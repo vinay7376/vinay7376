@@ -145,22 +145,6 @@ const vinayPal = {
         <a href="https://github.com/vinay7376"><b>📂 View Code</b></a>
       </td>
     </tr>
-    <tr>
-      <td>
-        <b>📋 Real-Time Kanban Board</b><br/>
-        <sub>Collaborative Task & Workflow Manager</sub>
-      </td>
-      <td>
-        • Multi-tenant board workspace with instant <b>Socket.IO</b> sync.<br/>
-        • Secure JWT authentication with Role-Based Access Control (RBAC).<br/>
-        • Drag-and-drop task status updates with optimistic UI rendering.
-      </td>
-      <td>
-        <code>React</code> <code>Node.js</code><br/>
-        <code>Socket.IO</code> <code>MongoDB</code><br/><br/>
-        <a href="https://github.com/vinay7376"><b>📂 View Code</b></a>
-      </td>
-    </tr>
   </tbody>
 </table>
 
