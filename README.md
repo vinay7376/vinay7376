@@ -1,127 +1,202 @@
- <div align="center">
+&#x20;\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0ea5e9&height=190&section=header&text=Vinay%20Pal&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Open-Source%20Contributor&descAlignY=60&descSize=17" width="100%" alt="Vinay Pal"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090e1a,45:142b4d,100:087eaa&height=210&section=header&text=VINAY%20PAL&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20OPEN-SOURCE%20CONTRIBUTOR&descAlignY=60&descSize=15](https://capsule-render.vercel.app/api?type=waving\&color=0:090e1a,45:142b4d,100:087eaa\&height=210\&section=header\&text=VINAY%20PAL\&fontSize=55\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=FULL-STACK%20DEVELOPER%20%7C%20OPEN-SOURCE%20CONTRIBUTOR\&descAlignY=60\&descSize=15)" width="100%" alt="Vinay Pal"/>
 
-**B.Tech CSE '27 · MERN Stack · Backend Development · Open Source**
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Full-Stack+Applications;Developing+Backend+Systems;Contributing+to+Open+Source;Learning+Through+Engineering](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=17\&duration=2800\&pause=900\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Building+Full-Stack+Applications;Developing+Backend+Systems;Contributing+to+Open+Source;Learning+Through+Engineering)" alt="Introduction"/>
 
-<a href="https://linkedin.com/in/vinaypal7376/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin"/></a>
-<a href="mailto:vphandia7376@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail"/></a>
-<a href="https://github.com/vinay7376"><img src="https://img.shields.io/badge/GitHub-vinay7376-181717?style=flat-square&logo=github"/></a>
+\<br/>
 
-</div>
+\<a href="[https://linkedin.com/in/vinaypal7376/](https://linkedin.com/in/vinaypal7376/)">\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>\</a>
+\<a href="mailto\:vphandia7376\@gmail.com">\<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>\</a>
+\<a href="[https://github.com/vinay7376](https://github.com/vinay7376)">\<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>\</a>
+
+\</div>
 
 ---
 
-## About
+## 01 / About Me
 
-I'm **Vinay Pal**, a Computer Science undergraduate at United College of Engineering and Research, Prayagraj (2027).
+I'm **Vinay Pal**, a Computer Science undergraduate at **United College of Engineering and Research, Prayagraj**, graduating in 2027.
 
-I build full-stack web applications and backend systems, work with APIs and databases, and contribute to open-source software. I enjoy solving engineering problems and learning by building practical projects.
+I build full-stack applications and backend systems, work with APIs and databases, and contribute to open-source software. I enjoy solving practical engineering problems and writing maintainable, tested code.
 
-- 🎓 B.Tech in Computer Science & Engineering — 2027
-- 💻 Focus: Full-Stack Development and Backend Engineering
-- 🌱 Currently exploring better software design and engineering practices
-- 🤝 Interested in Software Development Internships and Open-Source Collaboration
+- 🎓 B.Tech — Computer Science & Engineering, 2027
+- 💻 Focus — Full-Stack Development, Backend Engineering
+- 🌱 Exploring — Software Design, Testing & System Development
+- 🎯 Open to — Software Development Internships
 
-## Technical Skills
+## 02 / Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Languages | C++, Python, JavaScript, SQL |
-| Frontend | React, HTML, CSS, Tailwind CSS, Framer Motion, Recharts |
-| Backend | Node.js, Express.js, FastAPI, REST APIs |
-| Databases | MongoDB, Mongoose |
-| Testing | Pytest, Vitest |
-| Tools | Git, GitHub, Postman, Ruff, GitHub Actions |
-| Core CS | DSA, OOP, DBMS, OS, Computer Networks |
+\<div align="center">
 
-## Featured Projects
+\<img src="[https://skillicons.dev/icons?i=cpp,python,js,react,tailwind,nodejs,express,fastapi,mongodb,mysql,git,github,postman,vite&perline=7](https://skillicons.dev/icons?i=cpp,python,js,react,tailwind,nodejs,express,fastapi,mongodb,mysql,git,github,postman,vite\&perline=7)" alt="Technical Skills"/>
 
-### 1. CorvoProcure — Procurement Management System
+\</div>
 
-A full-stack procurement platform for chat-based purchase requests, policy evaluation, supplier matching and purchase order processing.
+| Area                  | Technologies                                              |
+| :-------------------- | :-------------------------------------------------------- |
+| **Languages**         | C++, Python, JavaScript, SQL                              |
+| **Frontend**          | React, HTML5, CSS3, Tailwind CSS, Framer Motion, Recharts |
+| **Backend**           | Node.js, Express.js, FastAPI, REST APIs                   |
+| **Database**          | MongoDB, Mongoose                                         |
+| **Testing & Quality** | Pytest, Vitest, Ruff                                      |
+| **Tools**             | Git, GitHub, Postman, GitHub Actions                      |
+| **Core CS**           | DSA, OOP, DBMS, Operating Systems, Computer Networks      |
 
-- Deterministic AST-based policy evaluation engine.
-- Dynamic procurement policy management.
-- Supplier matching and purchase order workflows.
-- Automated testing with Vitest.
+## 03 / Featured Projects
 
-**Stack:** JavaScript, Node.js, Express.js, MongoDB, Vitest
+\<div align="center">
 
-[Repository](https://github.com/vinay7376/purchase-management-system) · [Live Demo](https://purchase-management-system-ath6.onrender.com)
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-### 2. Swag-e-Swaad — Food Ordering Platform
+\<h3>🍽️ Swag-e-Swaad\</h3>
 
-A full-stack food ordering application with customer authentication, cart management, payments and an admin dashboard.
+\<strong>Full-Stack Food Ordering Platform\</strong>
 
-- JWT authentication and role-based access.
-- Razorpay payment integration.
-- AI-powered food assistant.
-- Menu and order management dashboard.
+A food ordering application with customer authentication, cart management, online payments and an admin dashboard.
 
-**Stack:** React, Node.js, Express.js, MongoDB, JWT, Razorpay
+**Key Features**
 
-[Repository](https://github.com/vinay7376/Swag-e-Swaad) · [Live Demo](https://swag-e-swaad.vercel.app)
+- JWT authentication
+- Razorpay payment integration
+- AI-powered food assistant
+- Menu and order management
 
-### 3. KavachSurface — Security Intelligence
+**Tech Stack**
 
-An AI-powered external attack surface and supply-chain intelligence project developed for a hackathon.
+\<img src="[https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)"/> \<img src="[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=flat-square\&logo=nodedotjs\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Razorpay-0C2451?style=flat-square](https://img.shields.io/badge/Razorpay-0C2451?style=flat-square)"/>
 
-**Stack:** Python
+[Live Demo ↗](https://swag-e-swaad.vercel.app) · [Source Code ↗](https://github.com/vinay7376/Swag-e-Swaad)
 
-[Repository](https://github.com/vinay7376/KavachSurface)
+\</td>
+\<td width="50%" valign="top">
 
-### 4. PayRecover AI — Revenue Recovery Agent
+\<h3>🏢 CorvoProcure\</h3>
 
-An AI-powered revenue recovery project developed for the Razorpay AI Buildathon.
+\<strong>Procurement Management System\</strong>
 
-[Repository](https://github.com/vinay7376/payrecover-ai)
+A procurement platform for purchase requests, policy evaluation, supplier matching and purchase order processing.
 
-## Open-Source Contributions
+**Key Features**
+
+- Chat-based purchase request intake
+- Deterministic AST-based policy engine
+- Supplier and catalog matching
+- Automated test coverage with Vitest
+
+**Tech Stack**
+
+\<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white](https://img.shields.io/badge/Express-000000?style=flat-square\&logo=express\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square\&logo=vitest\&logoColor=white)"/>
+
+[Live Demo ↗](https://purchase-management-system-ath6.onrender.com) · [Source Code ↗](https://github.com/vinay7376/purchase-management-system)
+
+\</td>
+\</tr>
+
+\<tr>
+\<td width="50%" valign="top">
+
+\<h3>🛡️ KavachSurface\</h3>
+
+\<strong>Security Intelligence Platform\</strong>
+
+An AI-powered hackathon project focused on external attack surface and supply-chain intelligence.
+
+**Focus Areas**
+
+- External attack surface intelligence
+- Supply-chain security insights
+- AI-assisted analysis
+
+**Tech Stack**
+
+\<img src="[https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)"/>
+
+[Explore Repository ↗](https://github.com/vinay7376/KavachSurface)
+
+\</td>
+\<td width="50%" valign="top">
+
+\<h3>💳 PayRecover AI\</h3>
+
+\<strong>AI-Powered Revenue Recovery Agent\</strong>
+
+A revenue recovery solution developed for the Razorpay AI Buildathon.
+
+**Focus Areas**
+
+- Payment recovery workflows
+- Retry and escalation handling
+- Duplicate prevention
+- Recovery analytics
+
+**Project**
+
+Razorpay AI Buildathon — Track 03
+
+[Explore Repository ↗](https://github.com/vinay7376/payrecover-ai)
+
+\</td>
+\</tr>
+\</table>
+
+\</div>
+
+## 04 / Open-Source Contributions
 
 **Optics Framework — Mozark AI**
 
 Contributing to an open-source test automation framework.
 
-- **[PR #1020 — Merged](https://github.com/mozarkai/optics-framework/pull/1020):** Multi-locator verification across runners, Python SDK and API endpoints.
-- **[PR #1050 — Merged](https://github.com/mozarkai/optics-framework/pull/1050):** Driver fail-fast error handling.
+| Pull Request                                                    | Contribution                                                            | Status |
+| :-------------------------------------------------------------- | :---------------------------------------------------------------------- | :----: |
+| [#1020](https://github.com/mozarkai/optics-framework/pull/1020) | Multi-locator verification across runners, Python SDK and API endpoints | Merged |
+| [#1050](https://github.com/mozarkai/optics-framework/pull/1050) | Driver fail-fast error handling                                         | Merged |
 
-[View All My Pull Requests](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3Avinay7376)
+\<div align="center">
 
-## Achievements & Certifications
+\<a href="[https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3Avinay7376](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3Avinay7376)">\<img src="[https://img.shields.io/badge/Explore-All%20Contributions-38BDF8?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore-All%20Contributions-38BDF8?style=for-the-badge\&logo=github\&logoColor=white)" alt="All Contributions"/>\</a>
 
-- **99.50 percentile** — Young Turks Core CS & DSA National Competency Assessment.
-- **200+ DSA problems** solved across LeetCode and GeeksforGeeks.
-- IBM SkillsBuild — MERN Stack Certification.
-- Completed IBM PBEL Internship.
+\</div>
 
-## GitHub Activity
+## 05 / Achievements & Certifications
 
-<div align="center">
+\<div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=vinay7376&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub Stats"/>
+\<img src="[https://img.shields.io/badge/99.50-Young%20Turks%20Percentile-2563EB?style=for-the-badge](https://img.shields.io/badge/99.50-Young%20Turks%20Percentile-2563EB?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/200%2B-DSA%20Problems-0F766E?style=for-the-badge](https://img.shields.io/badge/200%2B-DSA%20Problems-0F766E?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/IBM-PBEL%20Internship-6D28D9?style=for-the-badge](https://img.shields.io/badge/IBM-PBEL%20Internship-6D28D9?style=for-the-badge)"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=vinay7376&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak"/>
+\</div>
 
-<br/>
+- **Young Turks:** 99.50 percentile in Core CS & DSA National Competency Assessment.
+- **IBM SkillsBuild:** MERN Stack Certification.
+- **IBM PBEL:** Completed internship.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinay7376&layout=compact&theme=tokyonight&hide_border=true" height="150" alt="Top Languages"/>
+## 06 / GitHub Statistics
 
-</div>
+\<div align="center">
 
-## Connect
+\<img src="[https://github-readme-stats.vercel.app/api?username=vinay7376&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=vinay7376\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" height="165" alt="GitHub Statistics"/>
 
-I'm interested in Software Development Internships, Full-Stack Developer opportunities and Open-Source Collaboration.
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=vinay7376&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=vinay7376\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" alt="Top Languages"/>
 
-- **LinkedIn:** [linkedin.com/in/vinaypal7376](https://linkedin.com/in/vinaypal7376/)
-- **Email:** [vphandia7376@gmail.com](mailto:vphandia7376@gmail.com)
-- **GitHub:** [github.com/vinay7376](https://github.com/vinay7376)
-- **LeetCode:** [Profile](https://leetcode.com/u/vinay7860/)
+\</div>
 
-<div align="center">
+---
 
-*Build · Learn · Contribute*
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:0ea5e9&height=90&section=footer" width="100%" alt="Footer"/>
+### Let's Connect & Build Something Meaningful
 
-</div>
+**Open to Software Development Internships and Open-Source Collaboration.**
+
+\<a href="mailto\:vphandia7376\@gmail.com"> \<img src="[https://img.shields.io/badge/Email%20Me-vphandia7376%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email%20Me-vphandia7376%40gmail.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email Vinay"/>\</a>
+
+\<br/>\<br/>
+
+*Build with purpose. Learn continuously. Contribute consistently.*
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090e1a,45:142b4d,100:087eaa&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:090e1a,45:142b4d,100:087eaa\&height=100\&section=footer)" width="100%" alt="Footer"/>
+
+\</div>
