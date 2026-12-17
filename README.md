@@ -50,13 +50,24 @@ I build full-stack applications and backend systems, work with APIs and database
 
 ## Open-Source Contributions
 
-**Optics Framework — Mozark AI**
+**[Optics Framework — Mozark AI](https://github.com/mozarkai/optics-framework)**
 
 Contributing to an open-source test automation framework.
+
+**Open Pull Requests**
+
+| Pull Request | Contribution | Status |
+|:--|:--|:--:|
+| [PR #2338](https://github.com/mozarkai/optics-framework/pull/2338) | Extended on-screen error detection across multiple interfaces | Open |
+| [PR #2316](https://github.com/mozarkai/optics-framework/pull/2316) | Virtual authenticator support and BiDi mocks | Open |
+| [PR #2313](https://github.com/mozarkai/optics-framework/pull/2313) | Aligned keywords across framework interfaces | Open |
+
+**Merged Pull Requests**
 
 | Pull Request | Contribution | Status |
 |:--|:--|:--:|
 | [PR #1020](https://github.com/mozarkai/optics-framework/pull/1020) | Multi-locator verification across runners, Python SDK and API endpoints | Merged |
+| [PR #1037](https://github.com/mozarkai/optics-framework/pull/1037) | Secret redaction and runtime environment variable expansion | Merged |
 | [PR #1050](https://github.com/mozarkai/optics-framework/pull/1050) | Driver fail-fast error handling | Merged |
 
 [View all my contributions](https://github.com/mozarkai/optics-framework/pulls?q=is%3Apr+author%3Avinay7376)
@@ -66,7 +77,7 @@ Contributing to an open-source test automation framework.
 - **99.50 percentile** — Young Turks Core CS & DSA National Competency Assessment.
 - **200+ DSA problems** solved across LeetCode and GeeksforGeeks.
 - **IBM SkillsBuild** — MERN Stack Certification.
-- **IBM PBEL** — Completed internship.
+- **IBM PBEL** — Internship completed.
 
 ## GitHub Statistics
 
