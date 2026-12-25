@@ -45,7 +45,7 @@ I build full-stack applications and backend systems, work with APIs and database
 |:--|:--|:--|
 | **🍽️ Swag-e-Swaad** | Full-stack food ordering platform with JWT authentication, Razorpay payments, AI assistant and admin dashboard. | [Live Demo](https://swag-e-swaad.vercel.app) · [GitHub](https://github.com/vinay7376/Swag-e-Swaad) |
 | **🏢 CorvoProcure** | Procurement management system featuring chat-based requests, AST-based policy evaluation, supplier matching and purchase order workflows. | [Live Demo](https://purchase-management-system-ath6.onrender.com) · [GitHub](https://github.com/vinay7376/purchase-management-system) |
-| **🛡️ KavachSurface** | AI-powered external attack surface and supply-chain intelligence hackathon project. | [GitHub][Live Demo](http://13.233.32.190/)(https://github.com/vinay7376/KavachSurface) |
+| **🛡️ KavachSurface** | AI-powered external attack surface and supply-chain intelligence hackathon project. | [Live Demo](http://13.233.32.190/) · [GitHub](https://github.com/vinay7376/KavachSurface)
 | **💳 PayRecover AI** | Revenue recovery agent developed for the Razorpay AI Buildathon. | [GitHub](https://github.com/vinay7376/payrecover-ai) |
 
 ## Open-Source Contributions
